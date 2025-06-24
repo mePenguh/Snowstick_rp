@@ -1,0 +1,6 @@
+{
+    "parent": "item/handheld_rod",
+    "textures": {
+        "layer0" : "snowstick:item/snowball_on_a_stick"
+    }
+}
